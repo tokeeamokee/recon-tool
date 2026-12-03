@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Exposure Scanner</title>
+<link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+<header class="hd">
+  <h1>Exposure Scanner</h1>
+  <p>Paths · secrets · subdomains · wayback · CMS · dorks</p>
+</header>
+
+<main class="mn">
+  <form id="sf" class="box">
+    <input id="target" type="text" placeholder="example.com" required autocomplete="off"/>
+    <button class="btn" type="submit">Scan</button>
+  </form>
+  <div id="prog" class="prog"></div>
+  <div id="out"></div>
+</main>
+
+<script src="/config.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
