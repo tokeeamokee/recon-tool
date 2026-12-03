@@ -1,0 +1,10 @@
+{
+  "name": "recon-tool",
+  "version": "2.0.0",
+  "description": "Aggressive public exposure scanner",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2" }
+}
