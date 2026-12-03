@@ -1,0 +1,7 @@
+{
+  "adminKey": "recon2026",
+  "delayMs": 310,
+  "timeoutMs": 6800,
+  "maxDownloadBytes": 262144,
+  "port": 9300
+}
